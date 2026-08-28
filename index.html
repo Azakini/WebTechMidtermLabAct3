@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JapanNature</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">JapanNature</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-info" type="button" data-bs-toggle="offcanvas" data-bs-target="#infoSidebar">
+                    Guide
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-3">
+        <div class="alert alert-primary alert-dismissible fade show" role="alert">
+            Welcome to my Japan Nature photo showcase! Click on the first card to see details in a popup modal.
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+
+    <section id="home" class="container mt-4">
+        <div id="natureCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#natureCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#natureCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#natureCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="https://imgs.search.brave.com/gUJ_cVF0kJw37bo7ERiTJ_FAu_0vxn6kIxqVs5tQpBY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90b2t5/by5ubC93cC1jb250/ZW50L3VwbG9hZHMv/MjAxNC8wOC9tb3Vu/dC1mdWppLW5hYmlq/LXRva3lvLWphcGFu/LmpwZw?w=1000" class="d-block w-100" alt="Mount Fuji">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Mount Fuji <span class="badge bg-danger">Popular</span></h5>
+                        <p>The iconic volcanic peak surrounded by natural landscapes.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://imgs.search.brave.com/mf-GyZr66JeiB80OtMqUa4MAm6OOPZen1F7ycgNerPA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTc0/NzY5NDY0L3Bob3Rv/L2JhbWJvby1ncm92/ZXMtaW4tc2FnYW5v/LWphcGFuLmpwZz9z/PTYxMng2MTImdz0w/Jms9MjAmYz1hejBy/QjBKV0p3TjdZcFpt/NjRpaUFXSTM1b0Jy/dlZsZ2pHQWRScHNT/endrPQ?w=1000" class="d-block w-100" alt="Kyoto Bamboo">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Arashiyama Bamboo Grove</h5>
+                        <p>A natural forest path located in Kyoto.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://stock.adobe.com/search?k=cherry+blossom+tree?w=1000" class="d-block w-100" alt="Cherry Blossoms">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Sakura Season</h5>
+                        <p>Spring cherry blossoms blooming in parks across Japan.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#natureCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#natureCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <section id="categories" class="container mt-5">
+        <h2 class="text-center mb-3">Featured Highlights</h2>
+        
+        <div class="row g-3 mb-3">
+            <div class="col-12 col-md-6">
+                <div class="p-3 bg-light border text-center">
+                    <h4>National Parks</h4>
+                    <p>Protected forests and volcanic mountain ranges.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="p-3 bg-light border text-center">
+                    <h4>Coastal Wonders</h4>
+                    <p>Beaches and rock formations along the coastline.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-3 mb-3">
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="p-2 bg-white border text-center">Spring Blossoms</div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="p-2 bg-white border text-center">Summer. Greens</div>
+            </div>
+            <div class="col-12 col-sm-12 col-lg-4">
+                <div class="p-2 bg-white border text-center">Autumn Foliage</div>
+            </div>
+        </div>
+
+        <div class="row g-2 mb-3">
+            <div class="col-6 col-md-3"><div class="p-2 bg-secondary text-white text-center">Lakes</div></div>
+            <div class="col-6 col-md-3"><div class="p-2 bg-secondary text-white text-center">Rivers</div></div>
+            <div class="col-6 col-md-3"><div class="p-2 bg-secondary text-white text-center">Valleys</div></div>
+            <div class="col-6 col-md-3"><div class="p-2 bg-secondary text-white text-center">Islands</div></div>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-12 col-lg-8">
+                <div class="p-3 bg-white border">
+                    <h5>Conservation Efforts</h5>
+                    <p>Japan maintains strict regulations to preserve ancient woodlands and protected wildlife reserves.</p>
+                </div>
+            </div>
+            <div class="col-12 col-lg-4">
+                <div class="p-3 bg-white border">
+                    <h5>Weather Info</h5>
+                    <p>Temperate climate with 4 distinct seasons throughout the year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="container mt-5">
+        <h2 class="text-center mb-4">Nature Image Gallery</h2>
+        
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/d2opEQz4XWkWdVYHlRhOAbEnWH4NbkYWpGqXcOcJiMY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjI2/Mzg4NzMyL3Bob3Rv/L21vdW50LWZ1amkt/c3VtbWVyLWRpcnQt/Y29uZS1uby1zbm93/LWxha2Uta2F3YWd1/Y2hpLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1mSHR4VEg5/RDN6Q3hTdlpYSTFC/SlBWcnlWTHVxOVNp/OUw4bHlCR0p2OEJB/PQ?w=500" class="card-img-top" alt="Mount Fuji View">
+                    <div class="card-body">
+                        <h5 class="card-title">Mount Fuji</h5>
+                        <p class="card-text">Snow-capped view of Japan's tallest peak.</p>
+                        <button type="button" class="btn btn-primary btn-sm w-100" data-bs-toggle="modal" data-bs-target="#imageModal">
+                            Open Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/OyT8fsfmob4zgdzfjaRmEaxWSzqWoXnjmGfLlVCgcig/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVy/c2QuY29tL3N0b3Jh/Z2UvbWVkaWEvOTc0/NzEvdGhlLXBhdGgt/dGhyb3VnaC10aGUt/QXJhc2hpeWFtYS1i/YW1ib28tR3JvdmUu/anBn?w=500" class="card-img-top" alt="Bamboo Forest">
+                    <div class="card-body">
+                        <h5 class="card-title">Bamboo Grove</h5>
+                        <p class="card-text">Tall bamboo stalks in Kyoto, Arashiyama.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://stock.adobe.com/search?k=cherry+blossom+tree?w=500" class="card-img-top" alt="Cherry Blossoms">
+                    <div class="card-body">
+                        <h5 class="card-title">Cherry Blossoms</h5>
+                        <p class="card-text">Pink sakura blooming along a calm riverbank.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=500" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">Lake Kawaguchi</h5>
+                        <p class="card-text">Reflections of Mount Fuji over peaceful water.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://images.unsplash.com/photo-1578637387939-43c525550085?w=500" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">Nara Forest Deer</h5>
+                        <p class="card-text">Wild deer resting near trees in Nara Park.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://www.swimming-in-japan.com/images/miyajima-1.jpg?w=500" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">Miyajima Coast</h5>
+                        <p class="card-text">Calm sea waters surrounding Itsukushima.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/NHP11BMRgFbdE5iJyACVrGdySPa_UNTv34K4ehUpDCg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9waG90/b3Muc211Z211Zy5j/b20vcGhvdG9zL2kt/S1JKNXc5di8wLzc5/NmIwNDJjL0wvaS1L/Uko1dzl2LUwuanBn?w=500" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">Autumn Leaves</h5>
+                        <p class="card-text">Vibrant red maple trees during Koyo season.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/KpKpBN1i6vLry7J4bMKcN_lSu5zdY_6AaftlaxsH5Ro/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTIv/MzM0Lzc1NC9zbWFs/bC90cmFucXVpbC16/ZW4tZ2FyZGVuLXdp/dGgta29pLXBvbmQt/YW5kLXN0b25lLXBh/Z29kYS1waG90by5q/cGc?w=500" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">Zen Garden Pond</h5>
+                        <p class="card-text">Traditional pond with moss and stone lanterns.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/GXV64Fsgt88h8T9Lu26ioCUx11--2Shc9s7Hd4Q0WoM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzU0LzA4Lzg1/LzM2MF9GXzY1NDA4/ODU3MF9INFFTeG41/cFVQT0dQOEZGSUJG/YklTRmoxWlJOU094/cC5qcGc?w=500" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">Hakone Mist</h5>
+                        <p class="card-text">Fog rolling over the hills of Hakone.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/b0KR8u3-4AyqTLFrca6LtLWA4r044KgwToIHw_yyyIg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ibG9n/LnNha3VyYS5jby93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8x/MC9ub3J0aGVybi1h/bHBzLTEtaGFrdWJh/LXZhbGxleS53ZWJw?w=500" class="card-img-top" alt="Japanese Alps">
+                    <div class="card-body">
+                        <h5 class="card-title">Northern Alps</h5>
+                        <p class="card-text">Rugged peaks in the Chubu region of Japan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://imgs.search.brave.com/WbkbIpZX4v7tNi6EJxT98JARtLTHaHA8iwXICPfigis/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy85/Lzk4L0tlZ29uX0Zh/bGxzXzEuanBn?w=500" class="card-img-top" alt="Waterfall">
+                    <div class="card-body">
+                        <h5 class="card-title">Kegon Falls</h5>
+                        <p class="card-text">Natural water dropping in Nikko National Park.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 my-card">
+                    <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=500" class="card-img-top" alt="Okinawa Coast">
+                    <div class="card-body">
+                        <h5 class="card-title">Okinawa Waters</h5>
+                        <p class="card-text">Clear emerald blue waters in southern Japan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Mount Fuji Landscape</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800" class="img-fluid rounded mb-3" alt="Mount Fuji Big View">
+                    <p class="text-start">
+                        Mount Fuji is an active stratovolcano located on the island of Honshu. It stands at 3,776 meters high and is considered one of Japan's Three Holy Mountains, known for its symmetrical cone shape.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="infoSidebar">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title"></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            
+        </div>
+    </div>
+
+    <section id="about" class="container mt-5">
+        <div class="card p-4 bg-light">
+            <h3>About This Website</h3>
+            <p>This gallery showcases the environment and nature across different prefectures of Japan.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="container mt-4">
+        <h3>Contact</h3>
+        <p>Email: floresalxenjohn@gmail.com</p>
+    </section>
+
+    <footer class="my-footer text-center">
+        <div class="container">
+            <p class="mb-0"></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
